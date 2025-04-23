@@ -43,10 +43,15 @@ This style is most commonly associated with players who prefer fast, high-reward
 Control Playstyle: Space and Frame Management
 
 The control playstyle focuses on dictating the flow of the match by restricting the opponent’s offensive and defensive options. Unlike rushdown, which applies constant pressure, control players aim to shut down aggression before it even begins. This is achieved through a combination of:
-•	Precise movement and spacing to limit the opponent’s ability to engage.
-•	Frame advantage and fast pokes to control offensive turns.
-•	Defensive checks (jabs, df1, low pokes) to interrupt momentum.
-•	Whiff punishment readiness, forcing opponents to commit to unsafe approaches.
+
+Movement and spacing to limit the opponent’s ability to engage.	
+
+Frame advantage and fast pokes to control offensive turns.
+
+Defensive checks (jabs, df1, low pokes) to interrupt momentum.
+
+Whiff punishment readiness, forcing opponents to commit to unsafe approaches.
+
 A control player’s primary strength is their ability to mitigate risk while frustrating the opponent into making mistakes. By maintaining tight frame control and optimal spacing, they can force their opponent into situations where engagement is always on their terms. This style is especially effective against aggressive and reckless players, as it denies them the freedom to apply their offense unchecked.
 The weakness of the control playstyle is that it requires patience and precise execution. Against an opponent who is willing to match their tempo or one who refuses to engage recklessly, a control player may struggle to open them up. Additionally, control-based strategies require a deep understanding of character matchups and frame data, as mistimed defensive challenges or incorrect space control can lead to the control player being forced into a disadvantageous position. This style is frequently employed by highly disciplined players who prefer a reactive rather than proactive approach. At the highest levels of play, control players tend to exhibit near-perfect execution of movement mechanics, allowing them to navigate space efficiently while denying their opponent engagement opportunities.
 
@@ -55,10 +60,14 @@ Counter-Hit Playstyle: Defensive Punishment
 Counter-hit playstyles operate on baiting an opponent into attacking recklessly and punishing their overextensions. This style is centered around delayed timing, frame traps, and defensive setups that exploit impatient or predictable opponents.
 
 The defining characteristic of a counter-hit player is their ability to recognize when an opponent is likely to press buttons and structure their gameplan around setting traps that lead to high-damage punishes. They do this by:
-•	Utilizing delayed counter-hit setups to intercept aggression.
-•	Applying defensive movement to create whiff opportunities.
-•	Recognizing and exploiting opponent rhythm and engagement habits.
-•	Layering tech traps and mind games to encourage predictable retaliation.
+
+Utilizing delayed counter-hit setups to intercept aggression.
+
+Applying movement to create whiff opportunities.
+
+Recognizing and exploiting opponent rhythm and engagement habits.
+
+Layering tech traps and mind games to encourage predictable retaliation.
 
 Counter-hit players are highly reactive, thriving against opponents who attempt to force their offense without discipline. They excel at punishing players who struggle with mental stack overload, as their gameplan revolves around creating the illusion of an opening and punishing the response.
 However, this playstyle can become ineffective against players who refuse to engage recklessly. Since counter-hit strategies rely on opponent aggression, they struggle against highly patient, defensive players who are willing to wait out interactions rather than committing to unsafe offense. Against these opponents, a counter-hit player must transition into a more proactive style or risk losing through inaction.
@@ -66,9 +75,13 @@ However, this playstyle can become ineffective against players who refuse to eng
 Evasive Playstyle: Whiff Punishing and Reactive Play
 
 The evasive playstyle is built around making an opponent’s offense ineffective by forcing whiffs, creating spacing traps, and reacting accordingly. This style incorporates:
-•	Sidesteps and backdashes to create openings.
-•	Stance and movement-based evasions to force an opponent’s offense to miss.
-•	A deep understanding of opponent attack ranges and engagement tendencies.
+
+Sidesteps and backdashes to create openings.
+
+
+Stance and movement-based evasions to force an opponent’s offense to miss.
+
+A deep understanding of opponent attack ranges and engagement tendencies.
 
 Whiff punishment is the primary damage source for an evasive player. By forcing an opponent to miss, they create opportunities to launch and deal high damage with minimal risk. The greatest strength of an evasive playstyle is that it negates the effectiveness of predictable aggression. Opponents who do not account for movement options will consistently whiff their attacks, allowing the evasive player to punish accordingly. However, this style has weaknesses against patient opponents who do not overextend. If an opponent refuses to swing into empty space, an evasive player may struggle to create whiff punish opportunities. Additionally, this playstyle requires exceptional movement and reaction speed, as mistimed evasion attempts can result in the opponent regaining offensive pressure.
 
@@ -120,9 +133,13 @@ The first phase of data collection is testing fundamental interactions.
 
 1. A player could begin by poking at their opponent’s defense with simple, universal Tekken tools, such as 1 jab, df1, and d4. These attacks are fast, low-commitment, and force an immediate reaction from the opponent. How the opponent responds provides valuable information about their default defensive habits. If they challenge after blocking a jab, they may be aggressive and impatient. If they always block low after d4, they may be overly defensive and susceptible to throws or mids. If they attempt to sidestep after blocking df1, they may be relying on movement-based defense rather than static blocking.
 2. Once baseline reactions have been identified, the next step is to test their responses to pressure, movement, and risk-reward situations. Some key questions to ask during this phase include:
-•	Does my opponent press buttons under pressure, or do they respect frame disadvantage?
-•	Does my opponent respond to movement-based disengagement (backdash, sidestep), or do they overcommit to attacking regardless of positioning?
-•	Does my opponent favor a specific wake-up option (tech roll, back roll, get-up kick, staying grounded)?
+
+Does my opponent press buttons under pressure, or do they respect frame disadvantage?
+
+Does my opponent respond to movement-based disengagement (backdash, sidestep), or do they overcommit to attacking regardless of positioning?
+
+Does my opponent favor a specific wake-up option (tech roll, back roll, get-up kick, staying grounded)?
+
 At this stage, a player should also identify which moves are most effective against their opponent and which moves are getting punished consistently. If an opponent struggles with tracking sidesteps, then movement-based defense should become a larger part of the strategy. If an opponent consistently interrupts delayed strings, then it may be more effective to use tight, frame-trap-heavy sequences instead.
 3. The final aspect of data collection involves determining where an opponent mentally “breaks” in the mental stack. Every player has a threshold at which they can no longer effectively process information, and this is where mistakes, autopilot responses, and panic decisions emerge. A player should assess at what level their opponent begins to make predictable mistakes—whether it is after blocking multiple pokes, when forced to defend against a stance mixup, or when pressured near the wall. Once this threshold is identified, the objective is to keep the opponent in this uncomfortable state for as long as possible.
 
@@ -131,6 +148,7 @@ At this stage, a player should also identify which moves are most effective agai
 Once data has been collected, the next phase is adaptation, which involves adjusting playstyle to exploit what has been learned about the opponent. A common mistake among mid-level players is forcing their preferred playstyle even when it is not optimal against a particular opponent. High-level play requires the willingness to change engagement methods based on what will yield the highest success rate.
 
 One of the most effective ways to enforce adaptive play is through opponent conditioning. Conditioning is the process of influencing an opponent’s expectations, then punishing them for reacting predictably. This follows a structured pattern:
+
 1.	Introduce an action repeatedly to establish it as a threat (e.g., using d4 multiple times to force the opponent to focus on blocking low).
 2.	Observe when the opponent starts adjusting to the action (e.g., they start blocking low preemptively).
 3.	Counter their adjustment by switching to an alternative option that punishes their reaction (e.g., introducing a mid such as df1 once they start blocking low).
@@ -163,10 +181,14 @@ Understanding how to construct an airtight defense requires a structured approac
 Passive defense is the first line of resistance against an opponent’s offense. It encompasses the fundamental skills of blocking, movement, and reducing unnecessary risk exposure. While many players reserve blocking for when they can no longer continue their offense, it is actually one of the most effective tools for forcing an opponent to commit to riskier actions. Blocking denies opponents easy damage and forces them to work harder to land meaningful hits.
 
 A strong passive defender understands that blocking is not simply about holding back, but about recognizing where gaps exist in an opponent’s pressure. Players must develop the ability to:
-•	Identify and respond to safe vs. unsafe attacks—knowing which moves can be punished and which should be respected.
-•	Utilize movement to avoid predictable offense—not every attack must be blocked if backdashes and sidesteps are applied correctly.
-•	Reduce panic decisions under pressure—many players fail on defense not because their reactions are slow, but because they panic and commit to desperate, unsafe retaliation attempts that play directly into the opponent’s hands.
+
+Identify and respond to safe vs. unsafe attacks—knowing which moves can be punished and which should be respected.
+
+Utilize movement to avoid predictable offense—not every attack must be blocked if backdashes and sidesteps are applied correctly.
+
+Reduce panic decisions under pressure—many players fail on defense not because their reactions are slow, but because they panic and commit to desperate, unsafe retaliation attempts that play directly into the opponent’s hands.
 One of the defining characteristics of passive defense is risk minimization. When forced into a defensive position, a player must evaluate whether they should take a small risk (such as attempting to sidestep out of pressure) or simply commit to blocking. The safest option is always to block, but experienced players also recognize when certain defensive options create better long-term conditions for their survival. For example, instead of blocking every mixup in a sequence, a strong defender might look for specific strings where movement or fuzzy guarding can allow them to escape the sequence entirely.
+
 Passive defense also extends into matchup knowledge and conditioning. Many characters have linear pressure sequences or exploitable gaps that can be negated through simple awareness. A player who understands these weaknesses will take significantly less damage on defense compared to one who mindlessly blocks everything. Passive defense is primarily built through experience and in the lab by gaining matchup knowledge. 
 
 The goal of passive defense training is to drill defensive counterplay into muscle memory (e.g. reacting to slow lows, ducking or sidestepping strings, and optimally punishing unsafe attacks).
@@ -174,9 +196,13 @@ The goal of passive defense training is to drill defensive counterplay into musc
 5.2 Active Defense – Controlling the Opponent’s Offense
 
 While passive defense involves reacting to an opponent’s attacks, active defense is about preemptively denying them the ability to run their offense effectively. This is done through a combination of:
-•	Interrupting loose pressure strings with jab checks and fast pokes.
-•	Utilizing movement preemptively to create space and force whiffs.
-•	Challenging pressure sequences before the opponent fully establishes their gameplan.
+
+Interrupting loose pressure strings with jab checks and fast pokes.
+
+Utilizing movement preemptively to create space and force whiffs.
+
+Challenging pressure sequences before the opponent fully establishes their gameplan.
+
 One of the most common examples of active defense is jab checking. Since most standing jabs are 10 frames, they can be used to interrupt opponents who do not play frame-tight offense. If an opponent’s string contains gaps or delays, a well-timed jab check can stop their offense outright. However, jab checking is not a universal solution—against frame-tight aggression, a mistimed jab will result in a counter-hit. The key is knowing when an opponent’s sequences contain breakable moments.
 Another core element of active defense is movement-based denial. Many players make the mistake of assuming that once they block a plus frame attack or a portion of a string, their only option is to continue blocking. However, certain attacks do not jail into follow-ups, meaning that a sidestep or backdash can be used to escape pressure before it escalates.
 Sidestepping in particular is one of the strongest active defensive tools because it allows a player to avoid linear pressure while forcing the opponent to make adjustments. A player who sidesteps correctly is not only avoiding damage but also potentially creating an opening to whiff punish their opponent’s next move. The key to successful sidestepping is recognizing which moves track and which do not, ensuring that sidesteps are only applied in situations where they are effective.
@@ -188,9 +214,13 @@ By applying active defense correctly, a player can force an opponent to second-g
 Reactive defense is the most advanced form of defensive play, requiring a player to actively analyze their opponent’s gameplan and adjust their defense accordingly. Unlike passive and active defense, which focus on pre-existing knowledge and preemptive decision-making, reactive defense is about real-time adaptation.
 
 A strong reactive defender recognizes patterns in an opponent’s offense and adjusts their responses mid-match. The best way to develop reactive defense is by tracking opponent habits across multiple rounds and games. Some common elements to observe include:
-•	Does the opponent always follow a plus-frame move with an immediate attack?
-•	Do they favor specific lows when they feel pressured?
-•	How do they respond when their initial attack string is blocked?
+
+Does the opponent always follow a plus-frame move with an immediate attack?
+
+Do they favor specific lows when they feel pressured?
+
+How do they respond when their initial attack string is blocked?
+
 Once an opponent’s tendencies are recognized, the goal is to punish them for repeating the same sequences. For example, if an opponent always follows a specific mid with a sidestep, the correct counterplay might be to use a tracking move to deny their movement (thus is the hallmark of a lot of anti-Lili strategies). If an opponent always retaliates with a quick jab after blocking, then introducing frame traps or counter-hit setups will exploit their habit.
 One of the most important aspects of reactive defense is choosing what to ignore in a matchup. It is impossible to react to every possible scenario, so a strong defender will focus on the attacks that are actually leading to their losses. If an opponent is landing high-damage counter-hits consistently, then reacting to those scenarios takes priority over worrying about minor pokes. By filtering out unnecessary information, a player reduces mental stack overload and can more effectively focus on high-impact defensive adjustments.
 
@@ -232,13 +262,21 @@ Each of these moves serves a specific purpose in neutral play, allowing Kazuya t
 Kazuya’s jab is fast (i10), safe (+1 on block), and plus on hit (+8), making it a strong tool for maintaining pressure. Since it is part of his generic jab series, it can be extended into 1,1 or 1,1,2, allowing for further pressure or confirming into a knockdown if necessary.
 
 The primary role of Kazuya’s jab is to:
-•	Interrupt the opponent’s offense, particularly against players who attempt to challenge loose pressure.
-•	Create a frame advantage situation that allows Kazuya to dictate the next move.
-•	Check movement and force the opponent into a more defensive stance.
+
+Interrupt the opponent’s offense, particularly against players who attempt to challenge loose pressure.
+
+Create a frame advantage situation that allows Kazuya to dictate the next move.
+
+Check movement and force the opponent into a more defensive stance.
+
 Since Kazuya is +1 on block after a jab, he retains control of the engagement as long as his opponent does not have a faster counter-option. This means he can:
-•	Jab again to check immediate retaliation.
-•	Go into df1 to further regulate movement and set up stagger pressure.
-•	Backdash or sidestep to bait whiffs from impatient opponents.
+
+Jab again to check immediate retaliation.
+
+Go into df1 to further regulate movement and set up stagger pressure.
+
+Backdash or sidestep to bait whiffs from impatient opponents.
+
 By repeatedly checking his opponent with jabs, Kazuya forces a mental burden on his opponent, conditioning them into defensive hesitation that will later allow him to transition into higher-damage mixups.
 
 6.2.2 Mid Poke (df1) – The Foundation of Kazuya’s Safe Offense
@@ -247,29 +285,45 @@ Kazuya’s df1 is an i15 mid poke that is -7 on block but +9 on hit, making it o
 1.	Regulating standing opponents and stopping sidesteps.
 2.	Forcing an engagement rhythm that conditions the opponent into a defensive mindset.
 Since df1 is safe on block and advantageous on hit, it allows Kazuya to reset his pressure even if the opponent respects his offense. This is especially useful because it can be chained into follow-ups:
-•	df1, df2 (-8 on block mid-mid string, forcing respect).
-•	df1,4 (-11 on block mid-high string, rewarding knockdown on hit).
-•	df1,2 (0 on block mid-high string that heat engages on hit, or remains +9 without heat).
+
+df1, df2 (-8 on block mid-mid string, forcing respect).
+
+df1,4 (-11 on block mid-high string, rewarding knockdown on hit).
+
+df1,2 (0 on block mid-high string that heat engages on hit, or remains +9 without heat).
+
 By conditioning his opponent to respect df1 pressure, Kazuya ensures that his mid-pressure remains intact, preventing opponents from stepping or ducking freely.
 
 6.2.3 Low Poke (d4) – Disrupting Opponent Expectations
 
 Kazuya’s d4 is a 12-frame low poke with high-crush properties, making it a useful tool for:
-•	Checking high attacks and disrupting aggressive opponents.
-•	Forcing the opponent to block low, conditioning them for mid mixups.
-•	Adding consistent chip damage over time.
+
+Checking high attacks and disrupting aggressive opponents.
+
+Forcing the opponent to block low, conditioning them for mid mixups.
+
+Adding consistent chip damage over time.
+
 While d4 is -4 on hit and -15 on block, it serves as a tempo-breaking tool rather than a pressure option. The goal is not to spam d4 recklessly but to use it just enough to make the opponent second-guess their standing guard. Once an opponent begins actively looking for d4, Kazuya can introduce:
-•	Hellsweep to capitalize on their low-blocking habit (most players wouldn’t hard duck against a d4, thus making the hellsweep much more effective).
-•	Mid launchers (such as f3 or ws2) to punish duck attempts.
-•	Staggered timing adjustments to catch defensive panic reactions.
+
+Hellsweep to capitalize on their low-blocking habit (most players wouldn’t hard duck against a d4, thus making the hellsweep much more effective).
+
+Mid launchers (such as f3 or ws2) to punish duck attempts.
+
+Staggered timing adjustments to catch defensive panic reactions.
+
 By integrating d4 into small Tekken interactions, Kazuya forces uncomfortable defensive choices that gradually break down an opponent’s ability to react to his stronger offensive tools.
 
 6.3 Building an Adaptive Gameplan with Simple Tekken
 
 Once Kazuya’s fundamental tools are established, the next step is to apply them dynamically based on the opponent’s responses. If an opponent:
-•	Challenges after blocking jabs, then Kazuya should introduce frame traps and counter-hit setups.
-•	Backdashes after blocking df1, then Kazuya should apply wavedash pressure to close space and force them into a corner.
-•	Blocks low after seeing d4, then Kazuya should punish them with mids to enforce standing defense.
+
+Challenges after blocking jabs, then Kazuya should introduce frame traps and counter-hit setups.
+
+Backdasfes after blocking df1, then Kazuya should apply wavedash pressure to close space and force them into a corner.
+
+Blocks low after seeing d4, then Kazuya should punish them with mids to enforce standing defense.
+
 By cycling through these adaptations, Kazuya maintains offensive control while systematically eliminating his opponent’s defensive options.
 
 6.4 Why a Simple Tekken Gameplan is Critical for Kazuya
